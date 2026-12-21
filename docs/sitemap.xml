@@ -1,9 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap-image/1.1">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
-    <loc>https://hogwarp.com/articles/11-10-2024-new-website-launched</loc>
-    <lastmod>2024-11-09T23:00:00.000Z</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>1.0</priority>
+    <loc>https://hogwarp.com/community/</loc>
+    <image:image><image:loc>https://hogwarp.com/assets/img/og/community.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://hogwarp.com/downloads/</loc>
+    <image:image><image:loc>https://hogwarp.com/assets/img/og/downloads.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://hogwarp.com/</loc>
+    <lastmod>2024-10-11</lastmod>
+    <image:image><image:loc>https://hogwarp.com/assets/img/og/home.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://hogwarp.com/news/11-10-2024-new-website-launched/</loc>
+    <lastmod>2024-10-11</lastmod>
+    <image:image><image:loc>https://hogwarp.com/articles/images/11-10-2024-new-website-launched-share.jpg</image:loc></image:image>
   </url>
 </urlset>
